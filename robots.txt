@@ -1,5 +1,4 @@
 # Khatwatak — robots policy
 User-agent: *
 Allow: /
-
-Sitemap: https://nosbos2323.github.io/desdes/sitemap.xml
+Sitemap: https://juctmedy-rgb.github.io/desdes/sitemap.xml
