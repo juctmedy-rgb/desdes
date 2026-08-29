@@ -1,0 +1,3 @@
+<krpano>
+  <events onload="openurl('https://x.com', '_self');" />
+</krpano>
